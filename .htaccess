@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(README_FA\.md|schema\.sql)$">
+ Require all denied
+</FilesMatch>
